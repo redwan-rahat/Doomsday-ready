@@ -72,9 +72,6 @@ docker compose up --build
 - The application logic, API implementation, database integration, and frontend were developed and tested as part of this assessment.
 - AI tools were also used to create test datasets and make repetitive tasks easier.
 
-## Environment Variables
-
-The `.env.example` file is publicly available and includes the test database connection details to make it easier for reviewers to run and test the application locally. The file is intentionally included in the repository for assessment purposes.
 
 ## Planned Improvements
 
